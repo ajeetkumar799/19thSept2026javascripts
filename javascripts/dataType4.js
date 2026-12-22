@@ -4,7 +4,7 @@
 
 // If you want to deal with bigger number then we should go for bigInt
 
-let num1 = 9007199254740992
+let num1 = 90071992547409881n
 console.log(num1)
 console.log(typeof num1) // Number 
 console.log(num1 + 5)  //9007199254740992 + 5 =  9007199254740996
