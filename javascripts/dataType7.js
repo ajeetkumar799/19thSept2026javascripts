@@ -10,6 +10,6 @@ console.log(box); //null
 console.log(typeof box); //object : Famous bug of javascript
 
 // Variable Reassignment
-box = "Chocolates";
+//box = "Chocolates";
 console.log(box); //Chocolates
 console.log(typeof box); //string
