@@ -67,3 +67,17 @@ console.log(sqrt)
 
 let sqrt1 = square(6)  //36
 console.log(sqrt1)
+
+//====================================================================
+// Function Declaration with default value
+// syntax: function functionname(Pararmeter1=defaultvalue1, Pararmeter2=defaultvalue2....) {//code}
+//====================================================================
+function greetUser(name="Guest")  //name=Virat
+{
+   console.log(`Welcome ${name}`)  //Welcome Virat
+}
+
+// call the function
+// syntax: functionname(arguments1, arguments2....)
+greetUser()  //Welcome Guest
+greetUser("Virat") //Welcome Virat
